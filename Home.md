@@ -19,11 +19,12 @@ Welcome to the Brainwave_WebViewer wiki!
 # API 
 
 처음 화면: 로그인 화면 
-"/": 메인 화면 - cookie 있으면 바로 로그인
-"/login": ID, Password, 회원가입, 로그인 버튼 
-"/login_process": 로그인 버튼 누를시 -> "/" redirect
-"/signIn": 회원가입 페이지 - email - verify(?), password
-"/signIn_process": 회원가입 완료 -> "/login" redirect
+: 메인 화면 - cookie 있으면 바로 로그인
+- POST /user/account/auth: 로그인 API
+- POST /user/account/signup: 회원가입 API
+- GET /user/account/check-duplicate/id/{id}: 이메일 중복 체크 API
+
+
 
 
 
