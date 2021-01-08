@@ -1,3 +1,7 @@
+Frontend: React.js
+Backend: Node.js, MySQL
+
+
 
 # 요구사항 정리 
 | 분류 | 소분류 | 사전 조건 | 기능 | 비고 |
