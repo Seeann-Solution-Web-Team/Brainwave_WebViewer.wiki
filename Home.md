@@ -1,4 +1,4 @@
-Welcome to the Brainwave_WebViewer wiki!
+
 # 요구사항 정리 
 | 분류 | 소분류 | 사전 조건 | 기능 | 비고 |
 |--|--|--|--|--|
