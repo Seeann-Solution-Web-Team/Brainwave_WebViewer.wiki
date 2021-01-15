@@ -29,7 +29,21 @@ Backend: Node.js, MySQL
 - POST /user/account/signup: 회원가입 API
 - GET /user/account/check-duplicate/id/{id}: 이메일 중복 체크 API
 
+태블릿 전용 
+- Data upload page 
+ - 로그인 시 데이터 페이지로 redirect
+ - 업로드, 삭제, select, 제목수정
+ - 업로드시 제목, 파일이름, 날짜(현재)
 
-
+그래프 컨트롤
+ - 채널 선택 (텍스트 박스) 컴마 분리
+ - 플레이, 정지, 리셋 (포커스 중간)
+ - 채널 번호 그래프 마다 
+ - 그래프 레이아웃 
+추후 추가
+ - 그래프 타임 스탬프 
+ - 필터 
+ - 스케일 보정 (timerange)
+ - 접었다 피는 사이드 바
 
 
